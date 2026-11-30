@@ -101,6 +101,11 @@ docker-compose.yml
 nginx.conf
 ```
 
+- **Continuous Voice Conversation** — Start the conversation once and FillVoice automatically listens, understands the response, updates the application, and asks for the next missing field.
+- **Natural Voice Corrections** — Users can correct previously entered information naturally, such as changing an incorrect family-income value.
+- **Scholarship Matching** — After completing the application, FillVoice can surface potentially relevant scholarship opportunities based on the collected profile information.
+- **Voice Scholarship Q&A** — Users can ask questions about matched scholarships using voice and get contextual answers based on the available scholarship information.
+
 ## Privacy note
 
 The prototype keeps application details in React memory for the current browser session and does not send form data to a backend. Reloading or starting over clears the session data. Speech recognition is performed by the browser, so microphone and transcript handling follow that browser’s privacy settings. Typing is always available as an alternative.
